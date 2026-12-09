@@ -49,7 +49,7 @@ export default function Projects() {
 
             {p.how && (
               <>
-                <h4>Как это делалось</h4>
+                <h4>О проекте:</h4>
                 <ul>
                   {p.how.map((step) => (
                     <li key={step}>{step}</li>
