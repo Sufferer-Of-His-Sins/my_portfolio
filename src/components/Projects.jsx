@@ -52,7 +52,14 @@ export default function Projects() {
                 <h4>О проекте:</h4>
                 <ul>
                   {p.how.map((step) => (
-                    <li key={step}>{step}</li>
+                    <li key={step}>
+                      {step.split('\n').map((line, index) => (
+                        <span key={`${line}-${index}`}>
+                          {index > 0 && <br />}
+                          {line}
+                        </span>
+                      ))}
+                    </li>
                   ))}
                 </ul>
               </>
